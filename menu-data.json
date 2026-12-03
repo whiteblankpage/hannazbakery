@@ -1,0 +1,254 @@
+[
+  {
+    "id": "cakes",
+    "name": "Cakes",
+    "items": [
+      {
+        "id": "chocolate-truffle-cake",
+        "name": "Chocolate Truffle Cake",
+        "description": "Rich chocolate cake layered with smooth truffle frosting.",
+        "price": "Rs 600"
+      },
+      {
+        "id": "butterscotch-inside",
+        "name": "Butterscotch Inside",
+        "description": "Soft cake with a creamy butterscotch filling.",
+        "price": "Rs 600"
+      },
+      {
+        "id": "red-velvet-cake",
+        "name": "Red Velvet Cake",
+        "description": "Velvety red sponge with smooth cream cheese frosting.",
+        "price": "Rs 600"
+      },
+      {
+        "id": "cheesecake",
+        "name": "Cheesecake",
+        "description": "Creamy cheesecake with a smooth, rich finish.",
+        "price": "Rs 600"
+      },
+      {
+        "id": "chocolate-inside-cake",
+        "name": "Chocolate Inside Cake",
+        "description": "Moist vanilla cake filled with creamy chocolate.",
+        "price": "Rs 700"
+      },
+      {
+        "id": "black-forest-cake",
+        "name": "Black Forest Cake",
+        "description": "Rich chocolate sponge layered with fresh cream and cherry filling.",
+        "price": "Rs 600"
+      },
+      {
+        "id": "white-forest-cake",
+        "name": "White Forest Cake",
+        "description": "Light vanilla sponge with whipped cream and chocolate shavings.",
+        "price": "Rs 600"
+      }
+    ]
+  },
+  {
+    "id": "pastries",
+    "name": "Pastries",
+    "items": [
+      {
+        "id": "black-forest-pastry",
+        "name": "Black Forest",
+        "description": "Chocolate sponge pastry layered with cream.",
+        "price": "Rs 60"
+      },
+      {
+        "id": "white-forest-pastry",
+        "name": "White Forest",
+        "description": "Light sponge pastry finished with cream.",
+        "price": "Rs 60"
+      },
+      {
+        "id": "butterscotch-pastry",
+        "name": "Butterscotch",
+        "description": "Butterscotch-flavored pastry with a sweet, creamy finish.",
+        "price": "Rs 70"
+      },
+      {
+        "id": "chocolate-pastry",
+        "name": "Chocolate",
+        "description": "Chocolate pastry with a rich cocoa flavor.",
+        "price": "Rs 60"
+      },
+      {
+        "id": "red-velvet-pastry",
+        "name": "Red Velvet",
+        "description": "Red velvet pastry with smooth cream frosting.",
+        "price": "Rs 60"
+      },
+      {
+        "id": "cheesecake-pastry",
+        "name": "Cheesecake",
+        "description": "Creamy cheesecake pastry with a smooth finish.",
+        "price": "Rs 60"
+      },
+      {
+        "id": "blueberry-pastry",
+        "name": "Blueberry",
+        "description": "Blueberry-flavored pastry with a sweet finish.",
+        "price": "Rs 70"
+      },
+      {
+        "id": "strawberry-pastry",
+        "name": "Strawberry",
+        "description": "Strawberry-flavored pastry with a sweet finish.",
+        "price": "Rs 70"
+      },
+      {
+        "id": "oreo-mousse",
+        "name": "Oreo Mousse",
+        "description": "Light, creamy mousse with Oreo pieces.",
+        "price": "Rs 70"
+      },
+      {
+        "id": "brownie",
+        "name": "Brownie",
+        "description": "Chocolate brownie with a rich, fudgy texture.",
+        "price": "Rs 70"
+      },
+      {
+        "id": "triple-layer-pastry",
+        "name": "Triple Layer",
+        "description": "Three cake layers with cream between each layer.",
+        "price": "Rs 80"
+      }
+    ]
+  },
+  {
+    "id": "bread",
+    "name": "Bread & biscuits",
+    "items": [
+      {
+        "id": "white-bread-small",
+        "name": "White Bread (Small)",
+        "description": "A small loaf of soft white bread.",
+        "price": "Rs 55"
+      },
+      {
+        "id": "white-bread",
+        "name": "White Bread",
+        "description": "Soft white bread for everyday meals.",
+        "price": "Rs 75"
+      },
+      {
+        "id": "tutti-frutti-bread",
+        "name": "Tutti Frutti Bread",
+        "description": "Sweet bread with tutti frutti pieces.",
+        "price": "Rs 100"
+      },
+      {
+        "id": "milk-bread",
+        "name": "Milk Bread",
+        "description": "Soft milk bread with a tender crumb.",
+        "price": "Rs 100"
+      },
+      {
+        "id": "brown-bread",
+        "name": "Brown Bread",
+        "description": "Hearty brown bread with a wholesome texture.",
+        "price": "Rs 160"
+      },
+      {
+        "id": "croissant",
+        "name": "Croissant",
+        "description": "Flaky croissant baked to a golden finish.",
+        "price": "Rs 80"
+      },
+      {
+        "id": "butter-cookies",
+        "name": "Butter Cookies",
+        "description": "Crisp cookies with a rich, buttery taste.",
+        "price": "Rs 80"
+      }
+    ]
+  },
+  {
+    "id": "muffins",
+    "name": "Muffins & rolls",
+    "items": [
+      {
+        "id": "chocolate-muffin",
+        "name": "Chocolate Muffin",
+        "description": "Chocolate-flavored muffin, sold by the packet.",
+        "price": "Rs 50 per packet"
+      },
+      {
+        "id": "vanilla-muffin",
+        "name": "Vanilla Muffin",
+        "description": "Vanilla-flavored muffin, sold by the packet.",
+        "price": "Rs 50 per packet"
+      },
+      {
+        "id": "cream-roll",
+        "name": "Cream Roll",
+        "description": "Soft roll filled with cream.",
+        "price": "Rs 30"
+      }
+    ]
+  },
+  {
+    "id": "cookies",
+    "name": "Cookies & macaroons",
+    "items": [
+      {
+        "id": "coconut-macaroons",
+        "name": "Coconut Macaroons",
+        "description": "Sweet coconut macaroons with a soft, chewy texture.",
+        "price": "Rs 100"
+      },
+      {
+        "id": "cookies",
+        "name": "Cookies",
+        "description": "Available individually or by the packet.",
+        "price": "Rs 30 each / Rs 100 per packet"
+      }
+    ]
+  },
+  {
+    "id": "drinks",
+    "name": "Drinks",
+    "items": [
+      {
+        "id": "black-tea",
+        "name": "Black Tea",
+        "description": "Freshly brewed black tea.",
+        "price": "Rs 20"
+      },
+      {
+        "id": "milk-tea-cutting",
+        "name": "Milk Tea (Cutting)",
+        "description": "A small serving of milk tea.",
+        "price": "Rs 25"
+      },
+      {
+        "id": "milk-tea-cup",
+        "name": "Milk Tea (Cup)",
+        "description": "A cup of freshly brewed milk tea.",
+        "price": "Rs 40"
+      },
+      {
+        "id": "lemon-tea",
+        "name": "Lemon Tea",
+        "description": "Freshly brewed tea with lemon.",
+        "price": "Rs 30"
+      },
+      {
+        "id": "black-coffee",
+        "name": "Black Coffee",
+        "description": "Freshly brewed black coffee.",
+        "price": "Rs 60"
+      },
+      {
+        "id": "milk-coffee",
+        "name": "Milk Coffee",
+        "description": "Freshly brewed coffee served with milk.",
+        "price": "Rs 100"
+      }
+    ]
+  }
+]

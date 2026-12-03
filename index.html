@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#8e1b3d">
+<meta name="format-detection" content="telephone=yes">
+<!-- EDIT: title + description (shown in search results and link previews) -->
+<title>Hannaz Bakery | Fresh-baked daily</title>
+<meta name="description" content="Freshly baked breads, delicious pastries, and handcrafted drinks from Hannaz Bakery.">
+<link rel="canonical" href="https://hannazbakery.netlify.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- Rose mark, drawn as vector. Reused in header, hero and footer. -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="rose" viewBox="0 0 100 100">
+    <ellipse cx="26" cy="78" rx="17" ry="7" transform="rotate(-25 26 78)" fill="#55703f"/>
+    <ellipse cx="74" cy="78" rx="17" ry="7" transform="rotate(25 74 78)" fill="#55703f"/>
+    <g fill="currentColor" stroke="#fffdfc" stroke-width="1.4">
+      <g fill-opacity=".4">
+        <circle cx="50" cy="24" r="17"/><circle cx="69" cy="37.8" r="17"/>
+        <circle cx="61.8" cy="60.2" r="17"/><circle cx="38.2" cy="60.2" r="17"/>
+        <circle cx="31" cy="37.8" r="17"/>
+      </g>
+      <g fill-opacity=".7">
+        <circle cx="56.5" cy="35.1" r="12"/><circle cx="60.5" cy="47.4" r="12"/>
+        <circle cx="50" cy="55" r="12"/><circle cx="39.5" cy="47.4" r="12"/>
+        <circle cx="43.5" cy="35.1" r="12"/>
+      </g>
+      <circle cx="50" cy="44" r="10"/>
+    </g>
+    <path d="M50 44m-4 0a4 4 0 1 1 4 4a7 7 0 0 1-7-7a10 10 0 0 1 10-10" fill="none" stroke="#fffdfc" stroke-width="1.6" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#top" id="top">
+    <svg class="mark" aria-hidden="true"><use href="#rose"/></svg>
+    <!-- EDIT: bakery name -->
+    <span>Hannaz Bakery</span>
+  </a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+  <nav aria-label="Main" id="main-nav">
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#visit">Visit</a>
+    <a href="tel:9828929105">Call to order</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="hero-text">
+      <!-- EDIT: headline + tagline -->
+      <h1>Freshly Baked Every Day</h1>
+      <p class="lead">Handcrafted breads, delicious pastries, and freshly brewed drinks made with quality ingredients and a passion for baking.</p>
+      <a class="btn" href="#menu">See the menu</a>
+      <a class="btn ghost" href="tel:9828929105">Call to place an order</a>
+      <a class="btn ghost" href="https://wa.me/9779828929105?text=Hi%20Hannaz%20Bakery%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener noreferrer">Order on WhatsApp</a>
+      <a class="btn ghost" href="https://m.me/100067863999423" target="_blank" rel="noopener noreferrer">Order on Messenger</a>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="big-rose"><use href="#rose"/></svg>
+      <span class="hana" lang="ja">花</span>
+    </div>
+  </section>
+
+  <figure class="photo wide">
+    <img src="images/image3.jpg" alt="Fresh dough prepared for baking" width="1920" height="1280" fetchpriority="high">
+  </figure>
+
+  <section id="menu" class="block">
+    <h2>Menu</h2>
+    <p class="note">Fresh flavors, quality ingredients, and something delicious for every visit.</p>
+    <nav class="category-jump" aria-label="Menu categories">
+      <a href="#cakes">Cakes</a>
+      <a href="#pastries">Pastries</a>
+      <a href="#bread">Bread</a>
+      <a href="#muffins">Muffins &amp; rolls</a>
+      <a href="#cookies">Cookies &amp; macaroons</a>
+      <a href="#drinks">Drinks</a>
+    </nav>
+    <!-- Photo gallery. Duplicate a <figure class="slide"> per photo. -->
+    <section class="carousel" aria-label="Photos" data-carousel>
+      <div class="slides">
+        <figure class="slide is-active">
+          <img src="images/image1.jpg" alt="Hannaz Bakery fresh-baked display" width="1920" height="1280">
+        </figure>
+        <figure class="slide">
+          <img src="images/image2.jpg" alt="Hannaz Bakery fresh-baked display" width="1920" height="1280">
+        </figure>
+        <figure class="slide">
+          <img src="images/image4.jpg" alt="Hannaz Bakery fresh-baked display" width="1920" height="1280">
+        </figure>
+        <figure class="slide">
+          <img src="images/image5.jpg" alt="Hannaz Bakery fresh-baked display" width="1920" height="1280">
+        </figure>
+        <figure class="slide">
+          <img src="images/image6.jpg" alt="Hannaz Bakery gallery photo" width="1920" height="1280">
+        </figure>
+        <figure class="slide">
+          <img src="images/image7.jpg" alt="Hannaz Bakery gallery photo" width="1920" height="1280">
+        </figure>
+        <figure class="slide">
+          <img src="images/image8.jpg" alt="Hannaz Bakery gallery photo" width="1920" height="1280">
+        </figure>
+        <figure class="slide">
+          <img src="images/image9.jpg" alt="Hannaz Bakery gallery photo" width="1920" height="1280">
+        </figure>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-button previous" type="button" aria-label="Previous photo">&larr;</button>
+        <div class="dots" aria-label="Choose a photo"></div>
+        <p class="carousel-count"></p>
+        <button class="carousel-button next" type="button" aria-label="Next photo">&rarr;</button>
+      </div>
+    </section>
+
+    <!-- Menu items are also stored in menu-data.json for the Netlify site. -->
+    <section class="cat" id="cakes">
+      <h3>Cakes</h3>
+      <ul class="items">
+        <li>
+          <div class="info">
+            <strong>Chocolate Truffle Cake</strong>
+            <span class="desc">Rich chocolate cake layered with smooth truffle frosting.</span>
+          </div>
+          <span class="price">Rs 600</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Butterscotch Inside</strong>
+            <span class="desc">Soft cake with a creamy butterscotch filling.</span>
+          </div>
+          <span class="price">Rs 600</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Red Velvet Cake</strong>
+            <span class="desc">Velvety red sponge with smooth cream cheese frosting.</span>
+          </div>
+          <span class="price">Rs 600</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Cheesecake</strong>
+            <span class="desc">Creamy cheesecake with a smooth, rich finish.</span>
+          </div>
+          <span class="price">Rs 600</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Chocolate Inside Cake</strong>
+            <span class="desc">Moist vanilla cake filled with creamy chocolate.</span>
+          </div>
+          <span class="price">Rs 700</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Black Forest Cake</strong>
+            <span class="desc">Rich chocolate sponge layered with fresh cream and cherry filling.</span>
+          </div>
+          <span class="price">Rs 600</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>White Forest Cake</strong>
+            <span class="desc">Light vanilla sponge with whipped cream and chocolate shavings.</span>
+          </div>
+          <span class="price">Rs 600</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cat" id="pastries">
+      <h3>Pastries</h3>
+      <ul class="items">
+        <li>
+          <div class="info">
+            <strong>Black Forest</strong>
+            <span class="desc">Chocolate sponge pastry layered with cream.</span>
+          </div>
+          <span class="price">Rs 60</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>White Forest</strong>
+            <span class="desc">Light sponge pastry finished with cream.</span>
+          </div>
+          <span class="price">Rs 60</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Butterscotch</strong>
+            <span class="desc">Butterscotch-flavored pastry with a sweet, creamy finish.</span>
+          </div>
+          <span class="price">Rs 70</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Chocolate</strong>
+            <span class="desc">Chocolate pastry with a rich cocoa flavor.</span>
+          </div>
+          <span class="price">Rs 60</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Red Velvet</strong>
+            <span class="desc">Red velvet pastry with smooth cream frosting.</span>
+          </div>
+          <span class="price">Rs 60</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Cheesecake</strong>
+            <span class="desc">Creamy cheesecake pastry with a smooth finish.</span>
+          </div>
+          <span class="price">Rs 60</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Blueberry</strong>
+            <span class="desc">Blueberry-flavored pastry with a sweet finish.</span>
+          </div>
+          <span class="price">Rs 70</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Strawberry</strong>
+            <span class="desc">Strawberry-flavored pastry with a sweet finish.</span>
+          </div>
+          <span class="price">Rs 70</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Oreo Mousse</strong>
+            <span class="desc">Light, creamy mousse with Oreo pieces.</span>
+          </div>
+          <span class="price">Rs 70</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Brownie</strong>
+            <span class="desc">Chocolate brownie with a rich, fudgy texture.</span>
+          </div>
+          <span class="price">Rs 70</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Triple Layer</strong>
+            <span class="desc">Three cake layers with cream between each layer.</span>
+          </div>
+          <span class="price">Rs 80</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cat" id="bread">
+      <h3>Bread &amp; biscuits</h3>
+      <ul class="items">
+        <li>
+          <div class="info">
+            <strong>White Bread (Small)</strong>
+            <span class="desc">A small loaf of soft white bread.</span>
+          </div>
+          <span class="price">Rs 55</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>White Bread</strong>
+            <span class="desc">Soft white bread for everyday meals.</span>
+          </div>
+          <span class="price">Rs 75</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Tutti Frutti Bread</strong>
+            <span class="desc">Sweet bread with tutti frutti pieces.</span>
+          </div>
+          <span class="price">Rs 100</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Milk Bread</strong>
+            <span class="desc">Soft milk bread with a tender crumb.</span>
+          </div>
+          <span class="price">Rs 100</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Brown Bread</strong>
+            <span class="desc">Hearty brown bread with a wholesome texture.</span>
+          </div>
+          <span class="price">Rs 160</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Croissant</strong>
+            <span class="desc">Flaky croissant baked to a golden finish.</span>
+          </div>
+          <span class="price">Rs 80</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Butter Cookies</strong>
+            <span class="desc">Crisp cookies with a rich, buttery taste.</span>
+          </div>
+          <span class="price">Rs 80</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cat" id="muffins">
+      <h3>Muffins &amp; rolls</h3>
+      <ul class="items">
+        <li>
+          <div class="info">
+            <strong>Chocolate Muffin</strong>
+            <span class="desc">Chocolate-flavored muffin, sold by the packet.</span>
+          </div>
+          <span class="price">Rs 50 per packet</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Vanilla Muffin</strong>
+            <span class="desc">Vanilla-flavored muffin, sold by the packet.</span>
+          </div>
+          <span class="price">Rs 50 per packet</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Cream Roll</strong>
+            <span class="desc">Soft roll filled with cream.</span>
+          </div>
+          <span class="price">Rs 30</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cat" id="cookies">
+      <h3>Cookies &amp; macaroons</h3>
+      <ul class="items">
+        <li>
+          <div class="info">
+            <strong>Coconut Macaroons</strong>
+            <span class="desc">Sweet coconut macaroons with a soft, chewy texture.</span>
+          </div>
+          <span class="price">Rs 100</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Cookies</strong>
+            <span class="desc">Available individually or by the packet.</span>
+          </div>
+          <span class="price">Rs 30 each / Rs 100 per packet</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="cat" id="drinks">
+      <h3>Drinks</h3>
+      <ul class="items">
+        <li>
+          <div class="info">
+            <strong>Black Tea</strong>
+            <span class="desc">Freshly brewed black tea.</span>
+          </div>
+          <span class="price">Rs 20</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Milk Tea (Cutting)</strong>
+            <span class="desc">A small serving of milk tea.</span>
+          </div>
+          <span class="price">Rs 25</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Milk Tea (Cup)</strong>
+            <span class="desc">A cup of freshly brewed milk tea.</span>
+          </div>
+          <span class="price">Rs 40</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Lemon Tea</strong>
+            <span class="desc">Freshly brewed tea with lemon.</span>
+          </div>
+          <span class="price">Rs 30</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Black Coffee</strong>
+            <span class="desc">Freshly brewed black coffee.</span>
+          </div>
+          <span class="price">Rs 60</span>
+        </li>
+        <li>
+          <div class="info">
+            <strong>Milk Coffee</strong>
+            <span class="desc">Freshly brewed coffee served with milk.</span>
+          </div>
+          <span class="price">Rs 100</span>
+        </li>
+      </ul>
+    </section>
+  </section>
+
+  <section id="about" class="block">
+    <h2>About us</h2>
+    <!-- EDIT: your story -->
+    <p>At <strong>Hannaz Bakery</strong>, we bring fresh flavors to your table every day. From oven-fresh baked goods to carefully crafted beverages, every item is prepared with attention to quality, taste, and freshness. Whether you're stopping by for a quick coffee or a sweet treat, we're here to make every visit memorable.</p>
+    <div class="about-videos" aria-label="Videos of Hannaz Bakery">
+      <video src="videos/vid-20261117-wa0000.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Hannaz Bakery video 1"></video>
+      <video src="videos/vid-20261117-wa0001.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Hannaz Bakery video 2"></video>
+      <video src="videos/vid-20261117-wa0003.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Hannaz Bakery video 3"></video>
+    </div>
+  </section>
+
+  <section class="block featured" aria-labelledby="featured-title">
+    <h2 id="featured-title">Fresh Flavors Await</h2>
+    <div class="featured-grid">
+      <article>
+        <h3>Fresh Ingredients</h3>
+        <p>We use carefully selected ingredients to ensure quality and great taste in every bite.</p>
+      </article>
+      <article>
+        <h3>Baked Daily</h3>
+        <p>Our products are baked fresh each day to deliver the best flavor and texture.</p>
+      </article>
+      <article>
+        <h3>Made With Care</h3>
+        <p>Every item is prepared with passion, attention to detail, and a commitment to excellence.</p>
+      </article>
+    </div>
+    <p class="note">Visit us today and enjoy freshly baked goods and handcrafted drinks.</p>
+  </section>
+
+  <section id="visit" class="block">
+    <h2>Visit</h2>
+    <div class="visit">
+      <div>
+        <h3>Find us</h3>
+        <!-- EDIT: address and email. -->
+        <address>
+          HANNAZ BAKERY UDHYOG<br>
+          M9RR+CMR, Bode<br>
+          Madhyapur Thimi, Bagmati Province, Nepal
+        </address>
+        <p><a class="tap" href="tel:9828929105">Call to place an order: 9828929105</a></p>
+        <p><a class="tap" href="mailto:sunenshahu@gmail.com">sunenshahu@gmail.com</a></p>
+        <!-- EDIT: paste your Google Maps share link into href -->
+        <p><a class="btn ghost" href="https://www.google.com/maps/place/HANNAZ+BAKERY+UDHYOG/@27.6913936,85.391695,17z/data=!3m1!4b1!4m6!3m5!1s0x39eb1bbaf43eb905:0xeec45bba6d48ff0a!8m2!3d27.6913936!4d85.391695!16s%2Fg%2F11jcmlbymd?entry=ttu&amp;g_ep=EgoyMDI2MTExMC4wIKXMDSoASAFQAw%3D%3D" rel="noopener noreferrer">Open in Maps</a></p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <table class="hours">
+          <tr><th scope="row">Monday</th><td>7:00 AM – 8:00 PM</td></tr>
+          <tr><th scope="row">Tuesday</th><td>7:00 AM – 8:00 PM</td></tr>
+          <tr><th scope="row">Wednesday</th><td>7:00 AM – 8:00 PM</td></tr>
+          <tr><th scope="row">Thursday</th><td>7:00 AM – 8:00 PM</td></tr>
+          <tr><th scope="row">Friday</th><td>7:00 AM – 8:00 PM</td></tr>
+          <tr><th scope="row">Saturday</th><td>7:00 AM – 8:00 PM</td></tr>
+          <tr><th scope="row">Sunday</th><td>7:00 AM – 8:00 PM</td></tr>
+        </table>
+      </div>
+      <div class="map-embed">
+        <iframe src="https://www.google.com/maps?q=27.6913936,85.391695&amp;z=17&amp;output=embed" title="Hannaz Bakery Udhyog location map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <svg class="mark" aria-hidden="true"><use href="#rose"/></svg>
+  <p>&copy; <span>2026</span> Hannaz Bakery</p>
+  <!-- EDIT: social links, add rel="noopener noreferrer" -->
+  <p class="social"><a class="tap" href="#" rel="noopener noreferrer">Instagram</a> <a class="tap" href="#" rel="noopener noreferrer">Facebook</a></p>
+</footer>
+
+</body>
+</html>
